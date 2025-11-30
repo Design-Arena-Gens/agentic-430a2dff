@@ -1,3 +1,23 @@
+## EduSpark – AI Assistant for Primary Teachers (India)
+
+Web app for generating creative classroom content, visual stories, and kids ebooks without external APIs. Built with Next.js, deployable to Vercel.
+
+### Local Dev
+```bash
+npm install
+npm run dev
+```
+
+### Build
+```bash
+npm run build && npm start
+```
+
+### Deploy to Vercel (Production)
+```bash
+npm run vercel:deploy
+```
+
 # AI-Generated Project
 
 This project was automatically generated using AI-powered code generation tools.
